@@ -7,7 +7,7 @@ Esta carpeta añade exclusivamente una demostración y su evidencia. No modifica
 Abra PowerShell en una terminal interactiva, con Docker iniciado y la imagen PostgreSQL 17 ya instalada. No necesita iniciar el Compose del proyecto ni suministrar una URL de base de datos.
 
 ```powershell
-Set-Location 'C:\Users\MARTIN GIL GARCIA\Documents\ChatGPT\Proyecto Nuclear\proyecto-nuclear-2'
+# Ejecute los comandos desde la raiz del repositorio.
 & '.\backend\docs\demostracion_pt_dcp_01\ejecutar.ps1' -Pausar
 ```
 

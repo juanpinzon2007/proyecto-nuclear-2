@@ -135,9 +135,9 @@ La escala, igualdad de pesos, ceros autorizados, Decimal y ROUND_HALF_UP de PREG
 Desde PowerShell, con Docker Engine abierto y las dependencias declaradas instaladas.
 
 ```powershell
-Set-Location C:\SPS\nuclear-acelerado-candidato
-$python = 'C:\Users\MARTIN GIL GARCIA\Documents\ChatGPT\Proyecto Nuclear\proyecto-nuclear-2\.venv\Scripts\python.exe'
-$env:PYTHONPATH = "$PWD\backend;C:\SPS\acelerado_nuclear_20261110\correo\vendor"
+# Ejecute desde la raiz de esta copia, con .venv preparado.
+$python = '.\.venv\Scripts\python.exe'
+$env:PYTHONPATH = (Join-Path (Get-Location) 'backend')
 $env:PYTHONDONTWRITEBYTECODE = '1'
 $env:PYTHONIOENCODING = 'utf-8'
 & $python -B backend/docs/postman/cobertura_27rf/ejecutar_rf.py --rf RF-04 --preparar

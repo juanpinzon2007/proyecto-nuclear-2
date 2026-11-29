@@ -41,7 +41,7 @@ En la consulta de muestra, 10 mediciones con `EXPLAIN (ANALYZE, BUFFERS)` tuvier
 
 ## 4. Correo electrónico y plantillas
 
-El remitente configurado es **adminsps8@gmail.com**. Gmail SMTP utiliza `smtp.gmail.com`, puerto `587` y `STARTTLS`. Se exige que la cuenta autenticada coincida con el remitente y tenga una contraseña de aplicación de 16 caracteres. El TLS valida el certificado del servidor. El servicio centralizado genera correo `multipart/alternative`, con HTML y texto plano. [Configuración SMTP oficial de Google](https://developers.google.com/workspace/gmail/imap/imap-smtp)
+El remitente configurado es **remitente@example.invalid**. Gmail SMTP utiliza `smtp.gmail.com`, puerto `587` y `STARTTLS`. Se exige que la cuenta autenticada coincida con el remitente y tenga una contraseña de aplicación de 16 caracteres. El TLS valida el certificado del servidor. El servicio centralizado genera correo `multipart/alternative`, con HTML y texto plano. [Configuración SMTP oficial de Google](https://developers.google.com/workspace/gmail/imap/imap-smtp)
 
 | Flujo existente | Contenido adaptado |
 |---|---|
@@ -62,7 +62,7 @@ El diseño usa fondo claro, cabecera oscura y acento cian, con jerarquía de tí
 
 ### Activar y probar Gmail
 
-1. Entra en la cuenta **adminsps8@gmail.com** y habilita la verificación en dos pasos. [Configuración de verificación en dos pasos](https://support.google.com/accounts/answer/185839?hl=es)
+1. Entra en la cuenta **remitente@example.invalid** y habilita la verificación en dos pasos. [Configuración de verificación en dos pasos](https://support.google.com/accounts/answer/185839?hl=es)
 2. Abre la herramienta de Google, crea una contraseña con el nombre «SPS SMTP» y copia los 16 caracteres. La opción depende de la política y protección de la cuenta. [Contraseñas de aplicación](https://myaccount.google.com/apppasswords) · [Ayuda de Google](https://support.google.com/accounts/answer/185833?hl=es)
 3. Guarda la contraseña de aplicación en `SCHEDULING_MAIL_PASSWORD` dentro del archivo `.env` de la raíz del proyecto. Conserva la clave Fernet ya configurada.
 4. Conserva `SCHEDULING_MAIL_ENABLED=false` para la primera prueba. Desde la raíz del repositorio ejecuta este comando. Usa una instancia de la API sin arrancar dependencias y envía un solo mensaje a la misma cuenta remitente.

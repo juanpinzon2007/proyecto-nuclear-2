@@ -6,7 +6,7 @@ Este documento conserva la evidencia histórica de la aplicación aislada.
 
 Fecha local: 4 de noviembre de 2026 (America/Bogota).
 Base: `origin/develop`, `4ade83a64ffef3347dba2c649b8461c75fb11741` (merge PR #7).
-Validación actual: `C:\Users\MARTIN GIL GARCIA\Documents\ChatGPT\Proyecto Nuclear\proyecto-nuclear-2`,
+Validación actual: `raiz del repositorio (.)`,
 rama `feature/backend-continuidad`. Los 11 archivos trasladados están presentes
 y sus SHA-256 coincidieron con el manifiesto del incremento anterior.
 No se copiaron nuevamente ni se sobrescribieron. No se crearon worktrees ni commits.
@@ -172,7 +172,7 @@ Reproducción mediante el ejecutor aislado conservado:
 
 ```powershell
 # Ejecutar desde la carpeta actual autorizada:
-Set-Location 'C:\Users\MARTIN GIL GARCIA\Documents\ChatGPT\Proyecto Nuclear\proyecto-nuclear-2'
+# Ejecute los comandos desde la raiz del repositorio.
 docker version --format '{{.Server.Version}}'
 & C:\Python313\python.exe -B .\evidencias\fase9_validacion_20261105T025639Z\ejecutar_validacion.py focal
 & C:\Python313\python.exe -B .\evidencias\fase9_validacion_20261105T025639Z\ejecutar_validacion.py general

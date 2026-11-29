@@ -75,11 +75,11 @@ En contenedores los dos archivos deben montarse de solo lectura mediante una con
 
 ## Reproducción y capturas
 
-En PowerShell, desde C:/SPS/nuclear-acelerado-candidato, con Docker Engine disponible y dependencias del backend instaladas en un entorno propio. La validación actual reutilizó el ejecutable Python existente y dependencias adicionales del directorio privado de laboratorio.
+Para reproducir este corte, use PowerShell desde la raíz de esta copia, con Docker Engine disponible y las dependencias del backend instaladas en .venv. La ejecución histórica reutilizó un entorno privado; las rutas siguientes son relativas y no dependen de ese equipo.
 
 ```powershell
-$py = 'C:\Users\MARTIN GIL GARCIA\Documents\ChatGPT\Proyecto Nuclear\proyecto-nuclear-2\.venv\Scripts\python.exe'
-$env:PYTHONPATH = (Join-Path (Get-Location) 'backend') + ';C:\SPS\acelerado_nuclear_20261110\correo\vendor'
+$py = '.\.venv\Scripts\python.exe'
+$env:PYTHONPATH = (Join-Path (Get-Location) 'backend')
 $env:PYTHONDONTWRITEBYTECODE = '1'
 & $py -B backend/docs/postman/cobertura_27rf/ejecutar_rf.py --rf RF-25 --preparar
 ```

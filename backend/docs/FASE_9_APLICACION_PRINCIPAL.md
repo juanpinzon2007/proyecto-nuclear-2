@@ -5,7 +5,7 @@ documenta el progreso puro y las operaciones de selección y cierre añadidas.
 Este informe conserva la evidencia del primer montaje limitado al escenario.
 
 Fecha local: 4 de noviembre de 2026, America/Bogota.
-Directorio único: `C:\Users\MARTIN GIL GARCIA\Documents\ChatGPT\Proyecto Nuclear\proyecto-nuclear-2`.
+Directorio único: `raiz del repositorio (.)`.
 Rama: `feature/backend-continuidad`. HEAD inicial y final:
 `eba0f7e83bf10fd685637ba911fc454f2252c6f2` (merge PR #8).
 Se ejecutó fetch y se comprobó igualdad con origin/develop antes de editar:

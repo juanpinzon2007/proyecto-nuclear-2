@@ -86,7 +86,7 @@ La revisión final de npm detectó **0 avisos de producción** y **16 avisos mod
 
 | Comprobación | Resultado |
 |---|---|
-| Configuración activa | `smtp.gmail.com`, STARTTLS en 587, usuario y remitente `adminsps8@gmail.com`. Validación del certificado y hostname habilitada. |
+| Configuración activa | `smtp.gmail.com`, STARTTLS en 587, usuario y remitente `remitente@example.invalid`. Validación del certificado y hostname habilitada. |
 | Coincidencia con el archivo privado | API y worker cargan la misma credencial configurada en `.env`. Comparación en memoria sin registrar la huella ni el valor. |
 | Exclusión de Git | `.env` y `frontend/.env` ignorados. Cero rutas coincidentes rastreadas. |
 | Ejemplo de entorno | Los campos de SMTP, cifrado de la cola y JWT están vacíos. |

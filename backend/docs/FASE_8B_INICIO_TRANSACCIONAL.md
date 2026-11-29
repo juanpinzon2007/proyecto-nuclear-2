@@ -158,7 +158,7 @@ El incidente del puerto al iniciar Docker se observó en el helper existente. No
 Docker Desktop debe estar operativo. La inspección usa la imagen ya instalada, sin pull ni contenedores del equipo. No edite archivos mientras pytest esté ejecutándose.
 
 ```powershell
-Set-Location 'C:\Users\MARTIN GIL GARCIA\Documents\ChatGPT\Proyecto Nuclear\proyecto-nuclear-2'
+# Ejecute los comandos desde la raiz del repositorio.
 docker image inspect docker.io/library/postgres:17 --format '{{.Id}}'
 
 $lanzador = @'
@@ -262,7 +262,7 @@ Se demuestran además: lectura desde otra Session SQL; conservación de P existe
 Comando focal reproducible (solo subproceso con opt-in del laboratorio; no modifica `.env`):
 
 ```powershell
-Set-Location 'C:\Users\MARTIN GIL GARCIA\Documents\ChatGPT\Proyecto Nuclear\proyecto-nuclear-2'
+# Ejecute los comandos desde la raiz del repositorio.
 docker image inspect docker.io/library/postgres:17 --format '{{.Id}}'
 & .\.venv\Scripts\python.exe -B -c "import os,subprocess,sys;e=os.environ.copy();[e.pop(n,None) for n in ('TEST_DATABASE_URL','SPS_IDENTITY_TEST_URL','SPS_PERSISTENCE_LAB_URL')];e.update(SPS_TEST_POSTGRESQL='0',SPS_TEST_IDENTITY_MAPPING_DOCKER='1',PYTHONDONTWRITEBYTECODE='1');sys.exit(subprocess.run([sys.executable,'-B','-m','pytest','-c','backend/pyproject.toml','backend/tests/integration/test_participation_provision.py','-v','-rs','--tb=short'],env=e).returncode)"
 ```
