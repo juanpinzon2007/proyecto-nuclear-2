@@ -48,3 +48,8 @@ dist/
 *.sqlite
 *.sqlite3
 scripts/dev_mail_outbox.log
+
+# Entornos privados generados por el laboratorio local
+Nuclear-MULTI.postman_environment.json
+Environment_ACTIVO.postman_environment.json
+acceso-local
